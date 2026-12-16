@@ -1,0 +1,6 @@
+{
+  "appId": "com.abdunn.waterfastmonitor",
+  "appName": "Water Fast Monitor",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
