@@ -1,0 +1,17 @@
+{
+  "name": "water-fast-monitor",
+  "version": "1.0.0",
+  "description": "Water Fast Monitor - Extended water fasting & hydration tracker",
+  "scripts": {
+    "build": "echo 'Static HTML ready'"
+  },
+  "dependencies": {
+    "@capacitor/core": "^6.0.0",
+    "@capacitor/local-notifications": "^6.0.0",
+    "@revenuecat/purchases-capacitor": "^8.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.0.0",
+    "@capacitor/android": "^6.0.0"
+  }
+}
